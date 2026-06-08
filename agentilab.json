@@ -1,0 +1,46 @@
+{
+  "id": "tavily",
+  "name": "Tavily",
+  "description": "Web search and content-extraction API purpose-built for LLMs, RAG systems, and AI agents. Returns ranked, cleaned, citation-ready results in a single call.",
+  "website": "https://tavily.com",
+  "docsUrl": "https://docs.tavily.com",
+  "categories": [
+    "Web Search",
+    "Data Extraction",
+    "AI Model Providers"
+  ],
+  "tags": [
+    "search",
+    "web",
+    "rag",
+    "citations",
+    "agents",
+    "extract",
+    "crawl"
+  ],
+  "auth": "Bearer token (Authorization header)",
+  "pricing": "Credit-based, usage metered",
+  "docs": {
+    "api": true,
+    "mcp": true,
+    "skill": true
+  },
+  "mcpTools": [
+    "tavily_search",
+    "tavily_extract",
+    "tavily_crawl",
+    "tavily_map"
+  ],
+  "envVars": [
+    "TAVILY_API_KEY"
+  ],
+  "featured_files": [
+    "api-docs/README.md",
+    "api-docs/02-api-reference/01-search-endpoint.md",
+    "mcp/README.md",
+    "mcp/docs/03-tools-reference.md",
+    "skill/SKILL.md"
+  ],
+  "fetch_base_url": "https://www.agentilab.ai/fetch/tavily",
+  "logo": "/logos/providers/tavily.png"
+}
